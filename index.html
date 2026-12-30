@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Kaïssa – Confidentialité et conditions</title>
+<style>
+body{margin:0;font-family:system-ui,-apple-system,Roboto,Arial,sans-serif;background:#F6F4EF;color:#1D1D1F;line-height:1.55}
+header{background:#0E7C66;color:#fff;padding:calc(env(safe-area-inset-top,0px) + 14px) 18px 14px;display:flex;align-items:center;gap:12px;position:sticky;top:0}
+header .k{width:34px;height:34px;border-radius:10px;background:#0A5C4C;color:#F2B705;font-weight:800;display:flex;align-items:center;justify-content:center}
+main{max-width:760px;margin:0 auto;padding:18px 18px 40px}
+h1{font-size:22px;margin:0 0 4px}h2{font-size:17px;margin:22px 0 6px;color:#0A5C4C}
+.c{background:#fff;border-radius:16px;padding:6px 18px 16px;border:1px solid #E6E2D8}
+li{margin:4px 0}.p{color:#6B6B70;font-size:14px}
+</style></head><body>
+<header><span class="k">K</span><b>Confidentialité et conditions</b></header>
+<main>
+<h1>Kaïssa</h1><p class="p">Applications Kaïssa Patron et Kaïssa Vendeur (caisse et stock) — dernière mise à jour : 30 décembre 2026.</p>
+<div class="c">
+
+<h2>1. À quoi sert Kaïssa</h2>
+<p>Kaïssa aide un commerçant (le « patron ») à tenir la caisse et le stock de ses magasins : ventes, reçus, crédits clients, arrivages, dépenses et bilans. L’appli Kaïssa Patron est utilisée par le patron ; l’appli Kaïssa Vendeur par les vendeurs qu’il a autorisés. Kaïssa est un outil de gestion : elle ne vend rien et ne garde pas l’argent des ventes.</p>
+
+<h2>2. Données enregistrées</h2>
+<ul>
+<li><b>Patron</b> : numéro de téléphone et code secret (le code est enregistré sous forme chiffrée, jamais en clair).</li>
+<li><b>Vendeurs</b> : nom, numéro de téléphone, magasin, code PIN (chiffré) et un identifiant technique aléatoire du téléphone, qui sert à empêcher l’utilisation d’un compte sur un autre appareil.</li>
+<li><b>Clients du magasin</b> : numéro de téléphone (pour envoyer le reçu), nom s’il est donné, achats, montants payés et crédits restant dus.</li>
+<li><b>Magasin</b> : nom, adresse, téléphones, numéro RCCM ou de compte contribuable s’il est donné, logo et signature du responsable.</li>
+<li><b>Activité</b> : produits, prix, stock, ventes, remises, annulations, dépenses (avec photo du justificatif si elle est ajoutée), fins de service et un journal des actions.</li>
+<li><b>Photos</b> : photos des articles, logo, signature, images des reçus et justificatifs, ajoutées volontairement par le patron ou le vendeur.</li>
+</ul>
+<p>Kaïssa ne collecte ni position GPS, ni contacts du téléphone, ni données bancaires, et n’affiche aucune publicité. Aucun outil de mesure d’audience n’est utilisé.</p>
+
+<h2>3. Où sont gardées les données</h2>
+<p>Les données sont enregistrées dans une feuille Google Sheets et un dossier Google Drive appartenant au compte Google utilisé pour le magasin, par l’intermédiaire d’un script Google Apps Script. Elles transitent de façon chiffrée (HTTPS). Le développeur de Kaïssa n’y accède pas, sauf si le patron lui donne accès pour l’aider. Google héberge ces données selon ses propres règles de confidentialité.</p>
+
+<h2>4. Utilisation et partage</h2>
+<ul>
+<li>Les données servent uniquement à la gestion du magasin : faire les ventes, établir les reçus, suivre le stock, les crédits et les comptes.</li>
+<li>Elles ne sont ni vendues, ni louées, ni utilisées pour de la publicité.</li>
+<li><b>Reçus WhatsApp</b> : quand le vendeur le décide, l’appli ouvre WhatsApp dans la discussion du client avec l’image du reçu ; c’est le vendeur qui l’envoie. Les règles de confidentialité de WhatsApp s’appliquent alors.</li>
+<li><b>Vérification du reçu</b> : le QR code du reçu ouvre une page qui affiche seulement le nom du magasin, le numéro du reçu, la date, le total et s’il est valide ou annulé, sans le nom ni le numéro du client.</li>
+<li><b>Exports</b> : le patron peut exporter son bilan (PDF ou fichier pour Excel) et choisir lui-même à qui l’envoyer.</li>
+</ul>
+
+<h2>5. Autorisations du téléphone</h2>
+<ul>
+<li><b>Internet</b> : pour enregistrer les ventes.</li>
+<li><b>Bluetooth</b> : seulement pour imprimer le reçu sur une imprimante à ticket appairée.</li>
+<li><b>Appareil photo et photos</b> : seulement quand vous choisissez d’ajouter une photo (article, logo, justificatif).</li>
+</ul>
+
+<h2>6. Durée de conservation et suppression</h2>
+<p>Les données sont gardées tant que le magasin utilise Kaïssa, pour sa gestion et ses obligations comptables. Les ventes ne peuvent pas être effacées depuis l’appli (elles peuvent seulement être annulées) afin d’éviter les fraudes. Le patron peut supprimer définitivement toutes les données en supprimant sa feuille Google Sheets et son dossier Google Drive. Un client qui veut consulter, corriger ou faire supprimer ses informations s’adresse au magasin ; il peut aussi écrire à l’adresse ci-dessous, qui transmettra au magasin concerné.</p>
+
+<h2>7. Sécurité</h2>
+<ul>
+<li>Codes chiffrés, un seul téléphone par compte, blocage après plusieurs codes erronés.</li>
+<li>Les vendeurs n’ont pas accès à la feuille Google Sheets ni aux bénéfices.</li>
+<li>Un journal garde la trace de chaque action importante.</li>
+</ul>
+
+<h2>8. Conditions d’utilisation</h2>
+<ul>
+<li>Kaïssa est un outil d’aide à la gestion ; le bilan produit n’est pas une comptabilité officielle (SYSCOHADA). Le commerçant reste responsable de ses prix, de ses déclarations et de ses obligations légales.</li>
+<li>Le patron est responsable des comptes qu’il crée pour ses vendeurs et de l’information de ses clients sur l’usage de leur numéro.</li>
+<li>Application à usage professionnel, réservée aux personnes de 18 ans et plus.</li>
+</ul>
+
+<h2>9. Contact</h2>
+<p>Makado, Côte d’Ivoire. E-mail : makadoapps@gmail.com</p>
+</div></main>
+</body></html>
